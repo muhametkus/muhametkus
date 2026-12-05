@@ -1,12 +1,134 @@
-<h1 align="center">Hello 👋, I'm Muhammet KUŞ</h1>
-<h3 align="center">A passionate Web developer</h3>
 
-- 📫 How to reach me **muhametkus@gmail.com**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14283e,100:2563eb&height=220&section=header&text=Muhammet%20KU%C5%9E&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Frontend%20%26%20.NET&descAlignY=58&descSize=16"/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/muhametkus" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="muhametkus" height="30" width="40" /></a>
-</p>
+<div align="center">
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+### Building software with purpose.
+
+**Enterprise Applications · Software Development · Scalable Systems**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhametkus)
+[![Email](https://img.shields.io/badge/Contact-161b22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhametkus@gmail.com)
+![Location](https://img.shields.io/badge/Istanbul-Türkiye-161b22?style=for-the-badge&logo=googlemaps&logoColor=white)
+
+</div>
+
+---
+
+## 01 — About
+
+I'm a software developer focused on building enterprise
+applications, intuitive user experiences, and maintainable
+software systems.
+
+My professional experience includes enterprise CRM platforms,
+financial business workflows, frontend development,
+and API integrations.
+
+I believe that great software is not just about writing code,
+but about understanding problems, making thoughtful
+engineering decisions, and delivering meaningful solutions.
+
+Currently expanding my expertise in backend development
+and scalable software architecture with the .NET ecosystem.
+
+## 02 — Engineering Focus
+
+<table>
+<tr>
+<td width="50%">
+
+### Frontend Engineering
+
+- Component-based development
+- Responsive user interfaces
+- REST API integrations
+- Maintainable frontend systems
+
+</td>
+<td width="50%">
+
+### Enterprise Applications
+
+- CRM platforms
+- Financial business workflows
+- Role-based access control
+- Business process automation
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+### Software Architecture
+
+- Clean Architecture
+- CQRS & MediatR
+- SOLID principles
+- Domain-oriented design
+
+</td>
+<td width="50%">
+
+### Product Development
+
+- Multi-tenant SaaS systems
+- AI-powered solutions
+- Workflow automation
+- Product-oriented engineering
+
+</td>
+</tr>
+</table>
+
+## 03 — Technology Ecosystem
+
+<div align="center">
+
+**Frontend Development**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,jquery,bootstrap,tailwind,html,css,sass&perline=10"/>
+
+<br/>
+
+**Backend & Database**
+
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,postgres,mysql,mongodb&perline=7"/>
+
+<br/>
+
+**Development Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,visualstudio&perline=5"/>
+
+</div>
+
+## 04 — Currently Exploring
+
+- Scalable backend development with ASP.NET Core
+- Clean Architecture and CQRS implementations
+- Multi-tenant application architecture
+- AI-assisted software development
+- Building SaaS products from the ground up
+
+## 05 — GitHub Activity
+
+<div align="center">
+
+<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=muhametkus&bg_color=0d1117&color=94a3b8&line=38bdf8&point=ffffff&area=true&hide_border=true"/>
+
+<img width="65%" src="https://streak-stats.demolab.com?user=muhametkus&theme=github-dark-blue&hide_border=true"/>
+
+</div>
+
+---
+
+<div align="center">
+
+**Clean code. Thoughtful architecture. Meaningful products.**
+
+*Great software starts with understanding the problem.*
+
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14283e,100:2563eb&height=100&section=footer"/>
