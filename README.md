@@ -1,5 +1,10 @@
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14283e,100:2563eb&height=220&section=header&text=Muhammet%20KU%C5%9E&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Developer%20%7C%20Frontend%20%26%20.NET&descAlignY=58&descSize=16"/>
+<img
+  width="100%"
+  alt="Muhammet KUS - Software Developer"
+  src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:14283e,100:2563eb&amp;height=220&amp;section=header&amp;text=Muhammet%20KUS&amp;fontSize=45&amp;fontColor=ffffff&amp;fontAlignY=35&amp;desc=Frontend%20Developer%20%7C%20.NET%20Developer&amp;descAlignY=58&amp;descSize=16"
+/>
+
 
 <div align="center">
 
