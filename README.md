@@ -1,139 +1,211 @@
 
+<!-- HEADER -->
+
 <img
   width="100%"
-  alt="Muhammet KUS - Software Developer"
-  src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:14283e,100:2563eb&amp;height=220&amp;section=header&amp;text=Muhammet%20KUS&amp;fontSize=45&amp;fontColor=ffffff&amp;fontAlignY=35&amp;desc=Frontend%20Developer%20%7C%20.NET%20Developer&amp;descAlignY=58&amp;descSize=16"
+  alt="Muhammet Kus - Software Developer"
+  src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:14283e,100:2563eb&amp;height=220&amp;section=header&amp;text=Muhammet%20KUS&amp;fontSize=45&amp;fontColor=ffffff&amp;fontAlignY=35&amp;desc=Software%20Developer%20%7C%20Frontend%20and%20.NET&amp;descAlignY=58&amp;descSize=16"
 />
-
 
 <div align="center">
 
-### Building software with purpose.
+<h3>Building software with purpose.</h3>
 
-**Enterprise Applications · Software Development · Scalable Systems**
+Enterprise Applications · Software Engineering · Scalable Systems
+
+<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhametkus)
 [![Email](https://img.shields.io/badge/Contact-161b22?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhametkus@gmail.com)
-![Location](https://img.shields.io/badge/Istanbul-Türkiye-161b22?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Location](https://img.shields.io/badge/Istanbul-Turkiye-161b22?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
 
 ---
 
-## 01 — About
+<!-- ABOUT -->
+
+## 01 — About Me
 
 I'm a software developer focused on building enterprise
 applications, intuitive user experiences, and maintainable
 software systems.
 
 My professional experience includes enterprise CRM platforms,
-financial business workflows, frontend development,
-and API integrations.
+financial business workflows, frontend engineering,
+and REST API integrations.
 
-I believe that great software is not just about writing code,
-but about understanding problems, making thoughtful
-engineering decisions, and delivering meaningful solutions.
+I approach software development with a focus on clean code,
+maintainability, and solving real-world business problems.
 
-Currently expanding my expertise in backend development
-and scalable software architecture with the .NET ecosystem.
+Currently expanding my expertise in the .NET ecosystem,
+backend development, and scalable software architecture.
+
+<!-- ENGINEERING FOCUS -->
 
 ## 02 — Engineering Focus
 
-<table>
-<tr>
-<td width="50%">
+### `01` &nbsp; Frontend Engineering
 
-### Frontend Engineering
+Building responsive, maintainable, and data-driven
+web applications with a focus on user experience.
 
-- Component-based development
-- Responsive user interfaces
-- REST API integrations
-- Maintainable frontend systems
+![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript)
+![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript)
+![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs)
+![jQuery](https://img.shields.io/badge/jQuery-161b22?style=flat-square&logo=jquery)
 
-</td>
-<td width="50%">
+### `02` &nbsp; Enterprise Applications
 
-### Enterprise Applications
+Developing business-critical CRM interfaces, financial
+workflows, and enterprise automation solutions.
 
-- CRM platforms
-- Financial business workflows
-- Role-based access control
-- Business process automation
+![CRM](https://img.shields.io/badge/CRM-161b22?style=flat-square&logoColor=white)
+![FinTech](https://img.shields.io/badge/FinTech-161b22?style=flat-square)
+![REST APIs](https://img.shields.io/badge/REST_APIs-161b22?style=flat-square)
+![RBAC](https://img.shields.io/badge/RBAC-161b22?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-161b22?style=flat-square)
 
-</td>
-</tr>
-<tr>
-<td width="50%">
+### `03` &nbsp; Software Architecture
 
-### Software Architecture
+Exploring scalable backend systems, architectural
+patterns, and maintainable application structures.
 
-- Clean Architecture
-- CQRS & MediatR
-- SOLID principles
-- Domain-oriented design
+![.NET](https://img.shields.io/badge/ASP.NET_Core-161b22?style=flat-square&logo=dotnet)
+![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-161b22?style=flat-square)
+![CQRS](https://img.shields.io/badge/CQRS-161b22?style=flat-square)
+![MediatR](https://img.shields.io/badge/MediatR-161b22?style=flat-square)
+![SOLID](https://img.shields.io/badge/SOLID-161b22?style=flat-square)
 
-</td>
-<td width="50%">
+### `04` &nbsp; Product Development
 
-### Product Development
+Exploring intelligent automation, multi-tenant
+platforms, and scalable digital products.
 
-- Multi-tenant SaaS systems
-- AI-powered solutions
-- Workflow automation
-- Product-oriented engineering
+![SaaS](https://img.shields.io/badge/SaaS-161b22?style=flat-square)
+![Multi-tenancy](https://img.shields.io/badge/Multi--tenancy-161b22?style=flat-square)
+![AI Integration](https://img.shields.io/badge/AI_Integration-161b22?style=flat-square)
+![Product Engineering](https://img.shields.io/badge/Product_Engineering-161b22?style=flat-square)
 
-</td>
-</tr>
-</table>
+<!-- TECHNOLOGY STACK -->
 
 ## 03 — Technology Ecosystem
 
 <div align="center">
 
-**Frontend Development**
+<h3>Frontend Development</h3>
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,jquery,bootstrap,tailwind,html,css,sass&perline=10"/>
-
-<br/>
-
-**Backend & Database**
-
-<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express,postgres,mysql,mongodb&perline=7"/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,jquery,bootstrap,tailwind,html,css,sass&amp;perline=10" alt="Frontend technologies"/>
 
 <br/>
 
-**Development Tools**
+<h3>Backend Development</h3>
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,visualstudio&perline=5"/>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,express&amp;perline=8" alt="Backend technologies"/>
+
+<br/>
+
+<h3>Database Technologies</h3>
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,firebase&amp;perline=8" alt="Database technologies"/>
+
+<br/>
+
+<h3>Development Tools</h3>
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,visualstudio,npm&amp;perline=8" alt="Development tools"/>
 
 </div>
 
-## 04 — Currently Exploring
+<!-- PROFESSIONAL EXPERIENCE -->
 
-- Scalable backend development with ASP.NET Core
-- Clean Architecture and CQRS implementations
-- Multi-tenant application architecture
-- AI-assisted software development
-- Building SaaS products from the ground up
+## 04 — Professional Experience
 
-## 05 — GitHub Activity
+My day-to-day engineering work focuses on:
+
+- Enterprise CRM application development
+- Financial business processes and workflows
+- Dynamic forms and data-driven interfaces
+- REST API integration and data management
+- Role-based access control
+- Business process automation
+- Application maintenance and modernization
+- Debugging and solving complex business requirements
+
+<!-- CURRENT FOCUS -->
+
+## 05 — Currently Exploring
+
+```yaml
+engineering:
+  frontend:
+    - Modern JavaScript
+    - TypeScript
+    - React Ecosystem
+    - Frontend Architecture
+
+  backend:
+    - ASP.NET Core
+    - Entity Framework Core
+    - RESTful API Design
+
+  architecture:
+    - Clean Architecture
+    - CQRS
+    - Domain-Driven Design
+    - SOLID Principles
+    - Multi-tenant Systems
+
+  innovation:
+    - SaaS Product Development
+    - Artificial Intelligence
+    - Intelligent Automation
+```
+
+<!-- GITHUB ACTIVITY -->
+
+## 06 — GitHub Activity
 
 <div align="center">
 
-<img width="90%" src="https://github-readme-activity-graph.vercel.app/graph?username=muhametkus&bg_color=0d1117&color=94a3b8&line=38bdf8&point=ffffff&area=true&hide_border=true"/>
+<img
+  width="100%"
+  alt="GitHub contribution activity"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=muhametkus&amp;bg_color=0d1117&amp;color=94a3b8&amp;line=38bdf8&amp;point=ffffff&amp;area=true&amp;hide_border=true"
+/>
 
-<img width="65%" src="https://streak-stats.demolab.com?user=muhametkus&theme=github-dark-blue&hide_border=true"/>
+<br/>
+
+<img
+  width="70%"
+  alt="GitHub contribution streak"
+  src="https://streak-stats.demolab.com?user=muhametkus&amp;theme=github-dark-blue&amp;hide_border=true"
+/>
 
 </div>
 
----
+<!-- ENGINEERING PHILOSOPHY -->
+
+## 07 — Engineering Philosophy
+
+> Good software is not defined by the amount of code written,
+> but by the value it delivers and the problems it solves.
 
 <div align="center">
 
-**Clean code. Thoughtful architecture. Meaningful products.**
+**Clean Code · Thoughtful Architecture · Meaningful Products**
 
-*Great software starts with understanding the problem.*
+<br/>
+
+[![LinkedIn](https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/muhametkus)
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14283e,100:2563eb&height=100&section=footer"/>
+<!-- FOOTER -->
+
+<img
+  width="100%"
+  alt=""
+  src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d1117,50:14283e,100:2563eb&amp;height=100&amp;section=footer"
+/>
